@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "modelId": "Meshy_AI_diorama_figure_model_20261120_image-to-3d-texture",
+  "name": "Meshy_AI_diorama_figure_model_20261120_image-to-3d-texture",
+  "sourceFormat": "glb",
+  "bounds": {
+    "min": [
+      -0.6663299798965454,
+      -0.9519749879837036,
+      -0.5659109950065613
+    ],
+    "max": [
+      0.6653029918670654,
+      0.9510020017623901,
+      0.562408983707428
+    ],
+    "center": [
+      -0.0005134940147399902,
+      -0.0004864931106567383,
+      -0.0017510056495666504
+    ],
+    "radius": 1.2910919573520148
+  },
+  "analysis": {
+    "vertices": 508554,
+    "triangles": 933996,
+    "materials": 1,
+    "submeshes": 1,
+    "fileBytes": 51181708,
+    "hasUvs": true,
+    "hasNormals": true,
+    "hasTangents": false,
+    "hasVertexColors": false,
+    "hasVariedVertexColors": false,
+    "textureCount": 4,
+    "textureMaxResolution": 4096,
+    "textureTotalBytes": 65634375,
+    "dimensions": [
+      1.3316329717636108,
+      1.9029769897460938,
+      1.1283199787139893
+    ],
+    "boundingBox": {
+      "min": [
+        -0.6663299798965454,
+        -0.9519749879837036,
+        -0.5659109950065613
+      ],
+      "max": [
+        0.6653029918670654,
+        0.9510020017623901,
+        0.562408983707428
+      ]
+    },
+    "hasRigging": false,
+    "hasAnimations": false,
+    "hasMorphTargets": false,
+    "estimatedRamBytes": 144297763,
+    "estimatedGpuBytes": 250618652,
+    "issues": [
+      {
+        "code": "oversized-textures",
+        "severity": "warn",
+        "message": "Hay texturas de 4096px; en WebAR móvil conviene limitar a 2048px o comprimir a WebP."
+      },
+      {
+        "code": "high-poly",
+        "severity": "warn",
+        "message": "Alta densidad (933.996 triángulos). Se recomienda generar LODs adaptativos."
+      }
+    ],
+    "needsOptimization": true,
+    "recommendedProfile": "balanced"
+  },
+  "profile": "auto",
+  "lods": [
+    {
+      "level": 0,
+      "path": "lod0.glb",
+      "triangles": 217998,
+      "vertices": 141540,
+      "bytes": 40769236,
+      "geometricError": 0.0006,
+      "screenSizeThreshold": 0.56
+    },
+    {
+      "level": 1,
+      "path": "lod1.glb",
+      "triangles": 57498,
+      "vertices": 47398,
+      "bytes": 35830688,
+      "geometricError": 0.00311,
+      "screenSizeThreshold": 0.32
+    },
+    {
+      "level": 2,
+      "path": "lod2.glb",
+      "triangles": 15166,
+      "vertices": 17840,
+      "bytes": 34376844,
+      "geometricError": 0.01797,
+      "screenSizeThreshold": 0.16
+    },
+    {
+      "level": 3,
+      "path": "lod3.glb",
+      "triangles": 7788,
+      "vertices": 11718,
+      "bytes": 34092404,
+      "geometricError": 0.48368,
+      "screenSizeThreshold": 0
+    }
+  ],
+  "textures": [
+    {
+      "id": "baseColor_baseColor_0",
+      "slot": "baseColor",
+      "path": "textures/baseColor_0",
+      "mimeType": "image/png",
+      "bytes": 27469398,
+      "width": 4096,
+      "height": 4096
+    },
+    {
+      "id": "normal_normal_0",
+      "slot": "normal",
+      "path": "textures/normal_0",
+      "mimeType": "image/png",
+      "bytes": 27520201,
+      "width": 4096,
+      "height": 4096
+    },
+    {
+      "id": "roughness_roughness_0",
+      "slot": "roughness",
+      "path": "textures/roughness_0",
+      "mimeType": "image/png",
+      "bytes": 5322388,
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "metalness_metalness_0",
+      "slot": "metalness",
+      "path": "textures/metalness_0",
+      "mimeType": "image/png",
+      "bytes": 5322388,
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "recommendedInitialLod": 3,
+  "streaming": {
+    "progressive": true,
+    "memoryBudgetMb": 96,
+    "meshCompression": "none",
+    "textureCompression": "webp"
+  },
+  "bakedMaps": {
+    "normal": false,
+    "ao": false,
+    "baseColorFromVertex": false
+  }
+}

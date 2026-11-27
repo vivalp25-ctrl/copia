@@ -1,0 +1,190 @@
+{
+  "entrySpaceId": "be47411b-e23c-459d-80ff-4be5f12c7cc8",
+  "objects": {
+    "1c788359-0f40-4663-bc53-c51acba1e5b9": {
+      "components": {},
+      "geometry": null,
+      "id": "1c788359-0f40-4663-bc53-c51acba1e5b9",
+      "light": {
+        "type": "directional",
+        "intensity": 1
+      },
+      "material": null,
+      "name": "Luz direccional",
+      "order": 2.5,
+      "parentId": "be47411b-e23c-459d-80ff-4be5f12c7cc8",
+      "position": [
+        20,
+        50,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "5e7b35a1-39af-41aa-b018-2a9db5173508": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.24,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/Meshy_AI_diorama_figure_model_20261120_image-to-3d-texture/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/Meshy_AI_diorama_figure_model_20261120_image-to-3d-texture/lod3.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "5e7b35a1-39af-41aa-b018-2a9db5173508",
+      "material": null,
+      "name": "Meshy_AI_diorama_figure_model_20261120_image-to-3d-texture",
+      "order": 0.5752463718507654,
+      "parentId": "72ee2205-8850-4d0d-9d55-69ae4c2618ef",
+      "position": [
+        -0.042,
+        0.021,
+        0.313
+      ],
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.356,
+        0.356,
+        0.356
+      ]
+    },
+    "72ee2205-8850-4d0d-9d55-69ae4c2618ef": {
+      "components": {},
+      "geometry": null,
+      "id": "72ee2205-8850-4d0d-9d55-69ae4c2618ef",
+      "imageTarget": {
+        "name": "WhatsApp_Image_2026-11-27_at_11_31_01_AM"
+      },
+      "material": null,
+      "name": "Marcador · WhatsApp_Image_2026-11-27_at_11_31_01_AM",
+      "order": 4.5,
+      "parentId": "be47411b-e23c-459d-80ff-4be5f12c7cc8",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "c1f018d0-05d0-4dd1-a4f2-2dd49a8ee249": {
+      "camera": {
+        "type": "perspective",
+        "fov": 60,
+        "nearClip": 0.01,
+        "farClip": 1000,
+        "xr": {
+          "xrCameraType": "world",
+          "phone": "AR",
+          "desktop": "disabled",
+          "headset": "disabled",
+          "direction": "back"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "c1f018d0-05d0-4dd1-a4f2-2dd49a8ee249",
+      "material": null,
+      "name": "Cámara",
+      "order": 0.5,
+      "parentId": "be47411b-e23c-459d-80ff-4be5f12c7cc8",
+      "position": [
+        0,
+        0.094,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "e1623968-dab9-48a3-9a29-8fcef3675d20": {
+      "components": {},
+      "geometry": null,
+      "id": "e1623968-dab9-48a3-9a29-8fcef3675d20",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Luz ambiental",
+      "order": 1.5,
+      "parentId": "be47411b-e23c-459d-80ff-4be5f12c7cc8",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "spaces": {
+    "be47411b-e23c-459d-80ff-4be5f12c7cc8": {
+      "activeCamera": "c1f018d0-05d0-4dd1-a4f2-2dd49a8ee249",
+      "id": "be47411b-e23c-459d-80ff-4be5f12c7cc8",
+      "name": "Espacio principal"
+    }
+  }
+}
